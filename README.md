@@ -196,3 +196,90 @@ Project Lead in Training | Robotics Enthusiast | HCLTech under NVIDIA
 > "Stay calm, stay curious, stay capybara."
 
 Built with ❤️, robotics, and capybara energy.
+          FRONT
+
+      ___________________
+     /                   \
+    /   CAPYBARA HEAD     \
+   /_______________________\
+   |   Ultrasonic Sensor   |
+   |      (Eyes) 👀        |
+   |-----------------------|
+   |                       |
+   |      ESP32 /          |
+   |      Arduino          |
+   |                       |
+   |   Battery Pack 🔋     |
+   |                       |
+   |-----------------------|
+   | Motor           Motor |
+   | Wheel           Wheel |
+   |                       |
+   | Motor           Motor |
+   | Wheel           Wheel |
+   \_______________________/
+
+           REAR
+               Head
+             _________
+            /         \
+           /  👀 👀    \
+          /_____________\
+                |
+      ______________________
+     |      ESP32 Board     |
+     |                      |
+     |     Battery Pack     |
+     |______________________|
+       O                O
+      Wheel          Wheel
+                 CAPYBARA ROBOT
+
+            +----------------+
+            |  HC-SR04       |
+            | Ultrasonic     |
+            +-------+--------+
+                    |
+                    |
+               +----+----+
+               | ESP32   |
+               |Arduino  |
+               +----+----+
+                    |
+      +-------------+-------------+
+      |                           |
+      |                           |
+ +----+----+                 +----+----+
+ |MotorDrv |                 | Servo   |
+ |L298N    |                 | SG90    |
+ +----+----+                 +----+----+
+      |
+ +----+----+----+----+
+ | Motor|         Motor|
+ +------+         +----+
+
+      Battery Pack (7.4V - 12V)
+Body:
+- Foam board
+- 3D printed shell
+- Acrylic sheet
+
+Electronics:
+- ESP32 Dev Board
+- L298N Motor Driver
+- 4 DC Gear Motors
+- HC-SR04 Sensor
+- 18650 Battery Pack
+
+Optional:
+- Camera Module
+- OLED Display
+- Speaker Module
+Capybara Robot V2
+├── ESP32 Controller
+├── OAK-D Camera
+├── Computer Vision
+├── Face Detection
+├── Object Tracking
+├── Voice Assistant
+└── Autonomous Navigation
