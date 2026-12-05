@@ -283,3 +283,31 @@ Capybara Robot V2
 ├── Object Tracking
 ├── Voice Assistant
 └── Autonomous Navigation
+markdown
+
+
+# 🤖 Robo Capybara 2.0
+
+An AI chatbot app for Windows and phones.
+
+## Planned Features
+
+- AI-powered conversations
+- Mobile-friendly chat interface
+- Installable web app support
+- Secure server-side AI connection
+
+## Repository
+
+[View Robo Capybara 2.0 on GitHub](https://github.com/RoboticsengrRiyu/Robo-Capybara-2.0)
+
+## Clone the Repository
+
+```bash
+git clone https://github.com/RoboticsengrRiyu/Robo-Capybara-2.0.git
+cd Robo-Capybara-2.0
+```
+
+## Status
+
+🚧 Under development.
