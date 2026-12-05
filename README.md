@@ -186,7 +186,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Rikuto**  
+**Louise**  
 Project Lead in Training | Robotics Enthusiast | HCLTech under NVIDIA
 
 ---
